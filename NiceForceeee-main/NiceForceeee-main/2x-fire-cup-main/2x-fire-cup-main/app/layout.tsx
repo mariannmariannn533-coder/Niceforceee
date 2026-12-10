@@ -14,7 +14,7 @@ const geistMono = Geist_Mono({
   subsets: ["latin"],
 });
 
-const SITE_URL = "https://turneu-niceforce.site";
+const SITE_URL = "https://niceforceeee-main.vercel.app";
 const SITE_NAME = "Turneu Niceforce";
 const DEFAULT_TITLE = "Turneu Niceforce — Free Fire";
 const DEFAULT_DESCRIPTION =
@@ -51,10 +51,6 @@ export const metadata: Metadata = {
       follow: true,
     },
   },
-  // Decomentează și pune codul tău din Google Search Console dacă ai deja unul:
-  // verification: {
-  //   google: "CODUL_TAU_DE_VERIFICARE",
-  // },
 };
 
 export default function RootLayout({ children }: { children: ReactNode }) {
